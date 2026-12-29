@@ -1,0 +1,6 @@
+-keep class com.cocytus.ttshw.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class com.yalantis.ucrop.** { *; }
+-keep interface com.yalantis.ucrop.** { *; }
+-keep class com.android.billingclient.api.** { *; }

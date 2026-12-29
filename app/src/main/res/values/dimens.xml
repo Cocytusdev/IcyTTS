@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_actionbar_height">56dp</dimen>
+    <dimen name="dialog_text">18sp</dimen>
+    <dimen name="save_btn_margin">8dp</dimen>
+</resources>

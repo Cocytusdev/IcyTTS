@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/cat_purchases">
+        <Preference
+            android:title="@string/menu_icytts_premium"
+            android:key="pref_premium"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cat_tts">
+        <SwitchPreferenceCompat
+            android:title="@string/pref_use_premium_voice"
+            android:key="pref_use_premium"
+            android:defaultValue="false"
+            app:isPreferenceVisible="false"/>
+        <Preference
+            android:title="@string/menu_select_voice"
+            android:key="pref_voice"/>
+        <Preference
+            android:title="@string/menu_premium_voice_settings"
+            android:key="pref_premium_voice_settings"/>
+        <Preference
+            android:title="@string/menu_speech_rate"
+            android:key="pref_rate"/>
+        <Preference
+            android:title="@string/menu_premium_voice_samples"
+            android:key="pref_voice_samples"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cat_appearance">
+        <Preference
+            android:title="@string/menu_change_color"
+            android:key="pref_color"/>
+    </PreferenceCategory>
+    <Preference
+        android:title="@string/menu_restore_purchases"
+        android:key="pref_restore"/>
+    <Preference
+        android:title="@string/menu_about"
+        android:key="pref_about"/>
+</PreferenceScreen>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="premium_voice_samples">
+        <item>Voice Sample #1</item>
+        <item>Voice Sample #2</item>
+        <item>Voice Sample #3</item>
+        <item>Voice Sample #4</item>
+        <item>Voice Sample #5</item>
+    </string-array>
+    <string-array name="rate_entries" />
+    <string-array name="rate_values" />
+    <string-array name="tts_method_entries">
+        <item>Automatic</item>
+        <item>Standard (device)</item>
+        <item>Premium (cloud)</item>
+    </string-array>
+    <string-array name="tts_method_values">
+        <item>AUTO</item>
+        <item>STANDARD</item>
+        <item>PREMIUM</item>
+    </string-array>
+    <string-array name="voice_entries" />
+    <string-array name="voice_values" />
+</resources>

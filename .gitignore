@@ -1,0 +1,39 @@
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Keystores and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.der
+key.properties
+keystore.properties
+
+# Local environment and Firebase client config
+local.properties
+app/google-services.json
+
+# Gradle and build outputs
+.gradle/
+build/
+app/build/
+app/release/
+app/debug/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE metadata
+*.iml
+.idea/
+.navigation/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
