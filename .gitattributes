@@ -10,3 +10,6 @@
 *.jar binary
 *.jks binary
 *.keystore binary
+
+*.html linguist-documentation
+index.md linguist-documentation
